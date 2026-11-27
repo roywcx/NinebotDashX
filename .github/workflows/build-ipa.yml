@@ -9,7 +9,7 @@ jobs:
   build:
     runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Select Xcode
         run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
@@ -37,7 +37,7 @@ jobs:
           shasum -a 256 NinebotDashX-2.0.0-unsigned.ipa > NinebotDashX-2.0.0-unsigned.ipa.sha256
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: NinebotDashX-ipa
           path: |
